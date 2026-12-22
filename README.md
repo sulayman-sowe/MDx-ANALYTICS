@@ -3,7 +3,7 @@
 This analyses is aimed at the validation of the MRCG Tecan DNA extraction platform as a contingency backup for our primarily-used QIAsymphony DNA extraction platform. 
 
 ###  Scientific Context
-If our only primary automated extraction platform (QIAsymphony) at MRC Gambia unit experiences unexpected downtime or hardware failure, automated extraction pauses.
+If our only primary automated extraction platform (QIAsymphony) in MRC unit The Gambia at LSHTM experiences unexpected downtime or hardware failure, automated extraction pauses.
 The objective is to establish a data driven validation to see if the Tecan extraction platform can serve as an immediate and reliable backup without compromising downstream processes.
 
 ### Study Design
